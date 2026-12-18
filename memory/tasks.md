@@ -6,7 +6,6 @@ A readable view of `memory/ledger.jsonl`. To change memory, use `vmem` (see AGEN
 ## Next steps
 
 - Save the first real handoff from the phone with the Handoff issue form. · 2026-11-25 · `task-3`
-- Test the new boot in the car: Grok should greet with the last session and say the memory code. · 2026-11-25 · `task-2`
 
 ## Waiting for a screen
 
@@ -15,3 +14,7 @@ A readable view of `memory/ledger.jsonl`. To change memory, use `vmem` (see AGEN
 ## Open questions
 
 - Can Grok in the car open raw.githubusercontent.com links, or only the GitHub page? · 2026-11-25 · `q-1`
+
+## Done in the last 30 days
+
+- Test the new boot in the car: Grok should greet with the last session and say the memory code. · done 2026-12-18 · `task-2` · Tested with Grok's voice agent in a Tesla: it works.

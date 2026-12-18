@@ -17,3 +17,4 @@
 {"op":"add","id":"dec-5","at":"2026-11-27","kind":"decision","text":"Keep the repo general, with no personal details about the user","why":"it is public and works as a reference for any voice agent.","topics":["grok-tesla"],"source":"desktop agent"}
 {"op":"set","id":"proj-1","at":"2026-11-27","state":"Version 2.1: a general, professional reference built on the vmem toolkit."}
 {"op":"session","id":"s-2026-11-27-1","at":"2026-11-27","topics":["grok-tesla"],"source":"desktop agent","summary":"Made the repo general and professional: no personal details, and rules written for any user of a voice agent.","items":["dec-5"]}
+{"op":"done","id":"task-2","at":"2026-12-18","note":"Tested with Grok's voice agent in a Tesla: it works."}

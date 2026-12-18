@@ -2,6 +2,10 @@
 
 Newest version on top.
 
+## 2.1.1 (2026-12-18)
+
+- **Tested in the car.** The boot was tested with Grok's voice agent in a Tesla and it works. The task is closed in memory and the research notes say so.
+
 ## 2.1 (2026-11-27)
 
 - **General and professional.** The repo now describes a generic user and holds no personal details: the instructions, roles, examples, docs, memory and tests were rewritten. `vmem.json` sets the owner to "the user" and the language to the user's own.

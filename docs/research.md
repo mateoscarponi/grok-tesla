@@ -48,7 +48,11 @@ These are general techniques from agent-memory work, adapted here to static file
 - **No server.** The point is a plain public link that any agent can open.
 - **No language model inside the tool.** `vmem` is deterministic and testable and needs no API keys in CI. The language model is the voice agent itself, which writes the handoff.
 
-## Open questions to test in the car
+## Tested in the car
+
+The boot was tested with Grok's voice agent in a Tesla in December 2026, and it works.
+
+Details still worth measuring:
 
 - How many links Grok opens per turn, and whether it follows raw links or only GitHub pages.
 - Whether Grok reads the whole README or cuts it, and whether the boot block survives.

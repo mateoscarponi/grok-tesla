@@ -4,7 +4,7 @@
 
 <!-- vmem:boot:start -->
 
-**Memory version:** 2026-11-27 · code "royal horizon" · 14 current items · 3 sessions
+**Memory version:** 2026-12-18 · code "crisp summit" · 13 current items · 3 sessions
 
 ## How to behave
 
@@ -44,7 +44,6 @@ If you cannot write text, say the three most important lines aloud instead, star
 **Next steps:**
 
 1. Save the first real handoff from the phone with the Handoff issue form.
-2. Test the new boot in the car: Grok should greet with the last session and say the memory code.
 
 **Open questions:** Can Grok in the car open raw.githubusercontent.com links, or only the GitHub page?
 
@@ -63,13 +62,13 @@ If you cannot write text, say the three most important lines aloud instead, star
 ## Load more only when you need it
 
 - **Topic pages** (read one when the conversation turns to it): [Grok Tesla](https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/topics/grok-tesla.md)
-- **Brief pack** (all current memory, about 696 tokens): https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/brief.md
-- **Full pack** (instructions, roles and all memory, about 3,813 tokens): https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/full.md
+- **Brief pack** (all current memory, about 672 tokens): https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/brief.md
+- **Full pack** (instructions, roles and all memory, about 3,823 tokens): https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/full.md
 - If a link fails, open the same path on https://github.com/mateoscarponi/grok-tesla/blob/main/
 
 ## Verify
 
-If the user asks for the memory code, answer "royal horizon". It changes every time memory changes, so it proves you read this version.
+If the user asks for the memory code, answer "crisp summit". It changes every time memory changes, so it proves you read this version.
 
 <!-- vmem:boot:end -->
 

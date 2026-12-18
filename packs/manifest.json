@@ -3,22 +3,22 @@
   "title": "Grok Tesla",
   "repo": "mateoscarponi/grok-tesla",
   "branch": "main",
-  "version": "2026-11-27.6e59e86d5174",
-  "code": "royal horizon",
-  "memory_date": "2026-11-27",
+  "version": "2026-12-18.8ef74a40bbda",
+  "code": "crisp summit",
+  "memory_date": "2026-12-18",
   "entry": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/boot.md",
   "counts": {
-    "current_items": 14,
-    "events": 19,
+    "current_items": 13,
+    "events": 20,
     "sessions": 3,
     "topics": 1
   },
   "files": [
     {
       "path": "README.md",
-      "bytes": 9496,
-      "tokens": 2341,
-      "sha256": "e5853d530962ae84b92d1a09a9374795080d4e028b485b5572e0842ef1fe70cd",
+      "bytes": 9396,
+      "tokens": 2316,
+      "sha256": "3b4bccfe6e98a93c0ef53da3db1bb1493a0508f6242601fd0f65f2f4e0014d6c",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/README.md"
     },
     {
@@ -44,9 +44,9 @@
     },
     {
       "path": "llms.txt",
-      "bytes": 2808,
-      "tokens": 702,
-      "sha256": "4e10992d2b3be713e85bfeb998c4f10429ed96b2cf4a2fa6cf7385334a633030",
+      "bytes": 2807,
+      "tokens": 701,
+      "sha256": "3edd292af61ac5ace05e11e8383ce0fe4a4967af66684970e8ee6ca9effdfbbe",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/llms.txt"
     },
     {
@@ -72,9 +72,9 @@
     },
     {
       "path": "memory/ledger.jsonl",
-      "bytes": 4132,
-      "tokens": 1033,
-      "sha256": "7b4f32d3d7f810ce5a1783f48653003ef3ad6f33e3646a4b49bf0f7b518e3069",
+      "bytes": 4240,
+      "tokens": 1060,
+      "sha256": "ff9e401e86e8410df80f4b1acb4a76d6ae942a34919455b4b249c6211a007cc6",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/memory/ledger.jsonl"
     },
     {
@@ -93,51 +93,51 @@
     },
     {
       "path": "memory/tasks.md",
-      "bytes": 739,
-      "tokens": 183,
-      "sha256": "8b8da37e98989a1f31032f0b4a4f6b7a061ed758767984f4b5e7dca5648a9650",
+      "bytes": 830,
+      "tokens": 206,
+      "sha256": "9a3cd437a5a59c1e2b20bec4bc4c8d28072dc8afcf56b08bda856a4b815c1764",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/memory/tasks.md"
     },
     {
       "path": "packs/boot.md",
-      "bytes": 3982,
-      "tokens": 995,
-      "sha256": "c1490480dbcb28d5a4e293244f3df22606bae1cadf4ba6d698affd931ad41ce8",
+      "bytes": 3882,
+      "tokens": 970,
+      "sha256": "37024c419642097d19b9899dbf8bfb3c6b886a9a257a6d193fda22219b234764",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/boot.md"
     },
     {
       "path": "packs/brief.md",
-      "bytes": 2785,
-      "tokens": 696,
-      "sha256": "0120a9417be9a5be0408e1d6e5c57ae40f32043613007ec1ee89287c0c3e3ed6",
+      "bytes": 2686,
+      "tokens": 672,
+      "sha256": "6939e9ee398aedca95fc7afdb08e5b4678acbeb616b6c06bffb205a06bf65118",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/brief.md"
     },
     {
       "path": "packs/check.md",
-      "bytes": 975,
-      "tokens": 244,
-      "sha256": "9066d23eb8402ee53a1afa4ee8ad4712bd4b2f5140818427851e0da3b9e4448a",
+      "bytes": 973,
+      "tokens": 243,
+      "sha256": "7d38055fab1539eaf234ae9092520bccbb39073c8f55fca1ac14e657cc5d5d61",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/check.md"
     },
     {
       "path": "packs/full.md",
-      "bytes": 15265,
-      "tokens": 3813,
-      "sha256": "e0c0ecbbe2ef98c32d71fcd0893c088eb8c566c1f95d4f838419141f682153a0",
+      "bytes": 15305,
+      "tokens": 3823,
+      "sha256": "93f2afab07d3056b4bd4a65e6bf6f9fee8bcb5e5e0942a536097579aa655b1ef",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/full.md"
     },
     {
       "path": "packs/spoken.txt",
-      "bytes": 495,
-      "tokens": 124,
-      "sha256": "2cfd9a1a6dace5b95207b776e44666f7d59c99b4a2a6af9d8317b7bdd42b6c83",
+      "bytes": 420,
+      "tokens": 105,
+      "sha256": "0066b0e6dc6b9ba1745d29f5f4bd9eb6f77f3ec4e7056fb3ea6f3267d2b578bd",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/spoken.txt"
     },
     {
       "path": "packs/topics/grok-tesla.md",
-      "bytes": 2026,
-      "tokens": 506,
-      "sha256": "a5e8e05db2e2ce974a39bddc13a577a62c9d9f91eb807e544cac8d408617f853",
+      "bytes": 2056,
+      "tokens": 514,
+      "sha256": "3e761d8e1e86bba25e4bfd80efe7618799c665132c586ae531795a10a50b448d",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/packs/topics/grok-tesla.md"
     },
     {
@@ -177,9 +177,9 @@
     },
     {
       "path": "sessions/s-2026-11-25-1.md",
-      "bytes": 1447,
+      "bytes": 1445,
       "tokens": 360,
-      "sha256": "2905bc0ef00406f3c119e8dbac26603aa90a70aad1792bfb77ce35512cc86dac",
+      "sha256": "63c0f4eef34d5df7c982ed20d86ab6cefae5c4232af683440ac5fc2c27c94877",
       "url": "https://raw.githubusercontent.com/mateoscarponi/grok-tesla/main/sessions/s-2026-11-25-1.md"
     },
     {
